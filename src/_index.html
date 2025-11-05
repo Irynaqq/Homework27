@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Slider</title>
+  </head>
+
+  <body>
+
+    <div id="carousel">
+      <div id="slides-container">
+        <div class="slide active">Slide 1</div>
+        <div class="slide">Slide 2</div>
+        <div class="slide">Slide 3</div>
+      </div>
+
+      <div id="indicators-container">
+        <div class="indicator active" data-slide-to="0"></div>
+        <div class="indicator" data-slide-to="1"></div>
+        <div class="indicator" data-slide-to="2"></div>
+      </div>
+
+      <div id="controls-container">
+        <button id="pause-btn"><i class="fas fa-pause"></i></button>
+        <button id="prev-btn">&lt;</button>
+        <button id="next-btn">&gt;</button>
+      </div>
+    </div>
+
+    <script src="main.js" type="module"></script>
+
+  </body>
+
+</html>
